@@ -403,6 +403,7 @@ func TestTheSecretKeyStaysOutOfOutput(t *testing.T) {
 		fmt.Sprintf("%#v", cfg),
 		fmt.Sprint(client),
 		fmt.Sprintf("%+v", client),
+		fmt.Sprintf("%#v", client),
 		logged.String(),
 	}
 	for _, out := range outputs {

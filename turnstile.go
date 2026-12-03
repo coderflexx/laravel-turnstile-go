@@ -174,6 +174,11 @@ func (t *Turnstile) String() string {
 	return "turnstile.Turnstile" + t.cfg.String()
 }
 
+// GoString keeps the secret key out of %#v output.
+func (t *Turnstile) GoString() string {
+	return "&" + t.String()
+}
+
 // Widget returns the widget markup for the configured site key, with
 // Cloudflare's defaults. Change its fields before rendering it.
 func (t *Turnstile) Widget() Widget {
